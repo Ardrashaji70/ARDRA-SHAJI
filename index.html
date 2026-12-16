@@ -26,7 +26,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #FFF6EC;outline-offset:3p
 .tech{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .tech-label{font-family:'Inter',system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase}
 .bg-art{filter:brightness(0.7)}
-@media(min-width:821px){.portrait{top:0!important;width:min(100%,80vh)!important;transform:translate(-50%,0)!important}}
+@media(min-width:821px){.portrait{top:0!important;width:min(100%,80vh)!important;transform:translate(-50%,0)!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}}
 .idle{transform-origin:50% 85%}
 .idle-0{animation:greet 2.6s ease-in-out infinite}
 .idle-1{animation:think 4s ease-in-out infinite}
@@ -90,16 +90,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #FFF6EC;outline-offset:3p
 <div id="tapzone" style="position: absolute; inset: 0; cursor: pointer"></div>
 
 <!-- Skill tags drifting around her -->
-<span class="float" style="left: 30%; top: 100px; animation-delay: -1s">React</span>
-<span class="float" style="left: 40%; top: 44px; animation-delay: -2.5s">HTML5</span>
-<span class="float" style="left: 50%; top: 118px; animation-delay: -0.5s">CSS3</span>
-<span class="float" style="left: 58%; top: 60px; animation-delay: -3.5s">JavaScript</span>
-<span class="float" style="left: 24%; top: 790px; animation-delay: -2s">Firebase</span>
-<span class="float" style="left: 72%; top: 790px; animation-delay: -4s">Git</span>
+<span class="float" style="left: 8%; top: 120px; animation-delay: -1s">React</span>
+<span class="float" style="left: 24%; top: 80px; animation-delay: -2.5s">HTML5</span>
+<span class="float" style="left: 74%; top: 130px; animation-delay: -0.5s">CSS3</span>
+<span class="float" style="left: 82%; top: 90px; animation-delay: -3.5s">JavaScript</span>
+<span class="float" style="left: 10%; top: 790px; animation-delay: -2s">Firebase</span>
+<span class="float" style="left: 84%; top: 790px; animation-delay: -4s">Git</span>
 
 
 <!-- About: a greeting -->
-<span class="bubble" data-scene="0" style="display:none; left: 63%; top: 175px">Hi, I'm Ardra!</span>
+<span class="bubble" data-scene="0" style="display:none; left: 66%; top: 200px">Hi, I'm Ardra!</span>
 
 <!-- Skills: code drifting up from her head -->
 <span class="token" aria-hidden="true" data-scene="1" style="display:none; left: 40%; top: 330px">&lt;/&gt;</span>
