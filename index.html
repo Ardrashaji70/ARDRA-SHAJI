@@ -27,6 +27,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #FFF6EC;outline-offset:3p
 .sn{font-family:'Inter',system-ui,sans-serif;font-size:12px;font-weight:600}
 .st{font-family:'Anton','Impact',sans-serif;font-size:28px;line-height:1.1;letter-spacing:.02em;text-transform:uppercase}
 .sc{grid-column:2;font-family:'Inter',system-ui,sans-serif;font-size:12px;font-weight:500;opacity:.85}
+.intro{position:fixed;inset:0;z-index:100;background:#2a1710;overflow:hidden;animation:introOut .9s ease 3.7s forwards}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+.intro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:brightness(.78);animation:introZoom 4.6s ease-out both}
+@keyframes introZoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+.intro-t{position:absolute;left:6vw;bottom:7vh;display:flex;flex-direction:column;gap:6px;font-family:'Anton','Impact',sans-serif;text-transform:uppercase;color:#FFF6EC;text-shadow:0 2px 12px rgba(30,12,6,.55)}
+.intro-hi{font-size:min(26vmin,220px);line-height:.9;transform-origin:20% 90%;animation:hiPop .7s cubic-bezier(.34,1.56,.64,1) .5s both,hiWave 1s ease-in-out 1.3s 2 }
+.intro-n{font-size:min(7vmin,64px);letter-spacing:.06em;animation:hiUp .7s ease 1.2s both}
+@keyframes hiPop{from{transform:scale(0) rotate(-20deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+@keyframes hiWave{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg)}75%{transform:rotate(8deg)}}
+@keyframes hiUp{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
 .h-hand{margin:0;font-family:'Caveat Brush','Segoe Print',cursive;font-weight:400;color:#FFF6EC;line-height:1.05}
 .bullets{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:20px;line-height:1.4;color:#FFF6EC}
 .block{flex:0 1 440px;min-width:0;display:flex;flex-direction:column;gap:16px;padding-top:20px;border-top:1px solid rgba(255,246,236,0.55)}
@@ -68,7 +78,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #FFF6EC;outline-offset:3p
 .panel,.panel-l,.panel-r{top:auto!important;bottom:88px;left:24px;right:auto;transform:none!important}
 .block{flex-basis:100%}
 }
-@media (prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce){.intro{animation-delay:.3s!important}
 *{transition:none!important;animation:none!important}
 }
 
@@ -78,6 +88,12 @@ a:focus-visible,button:focus-visible{outline:2px solid #FFF6EC;outline-offset:3p
 </head>
 <body>
 <div style="position: relative; background: linear-gradient(90deg, #D58F6A 0%, #BA785C 50%, #905944 100%); color: #FFF6EC; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.5; text-shadow: 0 1px 3px rgba(20,10,5,0.4); min-height: 100%">
+
+<!-- Opening: a quick hello -->
+<div class="intro" aria-hidden="true">
+<img src="intro.jpg" alt="">
+<div class="intro-t"><span class="intro-hi">Hi!</span><span class="intro-n">I'm Ardra</span></div>
+</div>
 
 <!-- The character stays pinned behind everything while the page scrolls -->
 <div style="position: sticky; top: 0; height: 1000px; margin-bottom: -1000px; overflow: hidden; background: linear-gradient(90deg,#9C6A50,#7D5240 50%,#66402F); z-index: 0">
