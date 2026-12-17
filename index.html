@@ -31,8 +31,10 @@ a:focus-visible,button:focus-visible{outline:2px solid #FFF6EC;outline-offset:3p
 @keyframes introOut{to{opacity:0;visibility:hidden}}
 .intro img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:brightness(.78);animation:introZoom 4.6s ease-out both}
 @keyframes introZoom{from{transform:scale(1.18)}to{transform:scale(1)}}
-.intro-t{position:absolute;left:6vw;bottom:7vh;display:flex;flex-direction:column;gap:6px;font-family:'Anton','Impact',sans-serif;text-transform:uppercase;color:#FFF6EC;text-shadow:0 2px 12px rgba(30,12,6,.55)}
-.intro-hi{font-size:min(26vmin,220px);line-height:.9;transform-origin:20% 90%;animation:hiPop .7s cubic-bezier(.34,1.56,.64,1) .5s both,hiWave 1s ease-in-out 1.3s 2 }
+.intro .intro-w{opacity:0;animation:introZoom 4.6s ease-out both,waveFlip .9s ease-in-out .5s infinite}
+@keyframes waveFlip{0%,100%{opacity:0}50%{opacity:1}}
+.intro-t{position:absolute;right:6vw;bottom:7vh;align-items:flex-end;display:flex;flex-direction:column;gap:6px;font-family:'Anton','Impact',sans-serif;text-transform:uppercase;color:#FFF6EC;text-shadow:0 2px 12px rgba(30,12,6,.55)}
+.intro-hi{font-size:min(26vmin,220px);line-height:.9;transform-origin:80% 90%;animation:hiPop .7s cubic-bezier(.34,1.56,.64,1) .5s both,hiWave 1s ease-in-out 1.3s 2 }
 .wv{display:inline-block;font-size:.8em;margin-left:.12em;transform-origin:70% 80%;animation:wv .5s ease-in-out 1.2s 6 alternate both}
 @keyframes wv{from{transform:rotate(-18deg)}to{transform:rotate(22deg)}}
 .intro-n{font-size:min(7vmin,64px);letter-spacing:.06em;animation:hiUp .7s ease 1.2s both}
@@ -95,6 +97,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #FFF6EC;outline-offset:3p
 <!-- Opening: a quick hello -->
 <div class="intro" aria-hidden="true">
 <img src="intro.jpg" alt="">
+<img class="intro-w" src="wave.jpg" alt="">
 <div class="intro-t"><span class="intro-hi">Hi!</span><span class="intro-n">I'm Ardra</span></div>
 </div>
 
